@@ -1,12 +1,21 @@
 # Inleiding tot Docker
 
-### Docker is een open-sourceplatform voor het bouwen, verpakken en uitvoeren van toepassingen in containers. Containers zijn lichtgewicht en kunnen overal worden uitgevoerd, waardoor ze ideaal zijn voor het implementeren van toepassingen in de cloud, on-premises en in containers.
+Docker is een open-sourceplatform voor het bouwen, verpakken en uitvoeren van toepassingen in containers. Containers zijn lichtgewicht en kunnen overal worden uitgevoerd, waardoor ze ideaal zijn voor het implementeren van toepassingen in de cloud, on-premises en in containers.
 
 # Belangrijkste concepten van Docker
 
-## Containers: Lichtgewicht, zelfstandige, uitvoerbare software-omgevingen die de toepassing en de bijbehorende afhankelijkheden bevatten.
-## Images: Angepaste bestandenysteemlaag die de basis vormt voor het maken van containers. Images bevatten de software, de runtime, de bibliotheken en de configuratiebestanden die nodig zijn voor de toepassing.
-## Dockerfile: Een script met instructies voor het bouwen van een Docker-image.
+## Containers: 
+
+Lichtgewicht, zelfstandige, uitvoerbare software-omgevingen die de toepassing en de bijbehorende afhankelijkheden bevatten.
+
+## Images: 
+
+Angepaste bestandenysteemlaag die de basis vormt voor het maken van containers. Images bevatten de software, de runtime, de bibliotheken en de configuratiebestanden die nodig zijn voor de toepassing.
+
+## Dockerfile: 
+
+Een script met instructies voor het bouwen van een Docker-image.
+
 ## Docker Hub: Een online opslagplaats voor het delen en beheren van Docker-images.
 
 # Installatie-instructies
