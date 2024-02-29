@@ -1,5 +1,6 @@
 # Inleiding tot Docker
-Docker is een open-sourceplatform voor het bouwen, verpakken en uitvoeren van toepassingen in containers. Containers zijn lichtgewicht en kunnen overal worden uitgevoerd, waardoor ze ideaal zijn voor het implementeren van toepassingen in de cloud, on-premises en in containers.
+
+### Docker is een open-sourceplatform voor het bouwen, verpakken en uitvoeren van toepassingen in containers. Containers zijn lichtgewicht en kunnen overal worden uitgevoerd, waardoor ze ideaal zijn voor het implementeren van toepassingen in de cloud, on-premises en in containers.
 
 # Belangrijkste concepten van Docker
 
