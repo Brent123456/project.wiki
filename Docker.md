@@ -29,19 +29,23 @@ Als u problemen ondervindt bij het installatieproces, raadpleeg dan de [Docker-d
 # Basiscommando's
 
 ## docker run: Voert een Docker-container uit.
-docker run -d -p 80:80 --name my-webserver my-webserver-image
+
+![image](https://github.com/Brent123456/project/assets/147054201/52620238-7229-401c-a055-b082d36b9651)
+
 
 ## docker build: Bouwt een Docker-image vanuit een Dockerfile.
 
-docker build -t my-webserver-image .
+![image](https://github.com/Brent123456/project/assets/147054201/6d7dd6a5-9e91-4351-b880-b793139e2d21)
+
 
 ## docker ps: Geeft een lijst van alle actieve Docker-containers.
 
-docker ps
+![image](https://github.com/Brent123456/project/assets/147054201/2f206980-d39e-47bd-a33d-cb19a9152608)
+
 
 ## docker images: Geeft een lijst van alle Docker-images op uw systeem.
 
-docker images
+![image](https://github.com/Brent123456/project/assets/147054201/e4cb96d3-d770-40e1-9b2c-fe9f08109bc8)
 
 # Dockerfile
 
