@@ -35,7 +35,7 @@ Als u problemen ondervindt bij het installatieproces, raadpleeg dan de [Docker-d
 
 ## docker build: Bouwt een Docker-image vanuit een Dockerfile.
 
-![image](https://github.com/Brent123456/project/assets/147054201/6d7dd6a5-9e91-4351-b880-b793139e2d21)
+![image](https://github.com/Brent123456/project/assets/147054201/bf55ecb4-ac1e-4a0d-99a4-e2edb31c90e1)
 
 
 ## docker ps: Geeft een lijst van alle actieve Docker-containers.
