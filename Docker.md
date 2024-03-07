@@ -30,33 +30,50 @@ Als u problemen ondervindt bij het installatieproces, raadpleeg dan de [Docker-d
 
 ## docker run: Voert een Docker-container uit.
 
-![image](https://github.com/Brent123456/project/assets/147054201/52620238-7229-401c-a055-b082d36b9651)
+      docker run -d -p 80:80 --name my-webserver my-webserver-image
 
 
 ## docker build: Bouwt een Docker-image vanuit een Dockerfile.
 
-![image](https://github.com/Brent123456/project/assets/147054201/bf55ecb4-ac1e-4a0d-99a4-e2edb31c90e1)
+      docker build -t my-webserver-image.
 
 
 ## docker ps: Geeft een lijst van alle actieve Docker-containers.
 
-![image](https://github.com/Brent123456/project/assets/147054201/2f206980-d39e-47bd-a33d-cb19a9152608)
-
+      docker ps
 
 ## docker images: Geeft een lijst van alle Docker-images op uw systeem.
 
-![image](https://github.com/Brent123456/project/assets/147054201/e4cb96d3-d770-40e1-9b2c-fe9f08109bc8)
+      docker images
+
 
 # Dockerfile
 
 Een Dockerfile is een script met instructies voor het bouwen van een Docker-image. Hier is een voorbeeld van een eenvoudige Dockerfile die een image bouwt met een eenvoudige webserver:
 
-![image](https://github.com/Brent123456/project/assets/147054201/be87a4ac-9c66-4d1b-94c9-45dd42e5fe9c)
+      FROM node:14
+      WORKDIR /app
+      COPY package*.json ./
+      RUN npm install
+      COPY . .
+      EXPOSE 80
+      CMD ["node", "app.js"]
 
 # Docker Compose
 
 Docker Compose is een hulpmiddel voor het definiëren en uitvoeren van meerdere Docker-containers. Een voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services:
 
-![image](https://github.com/Brent123456/project/assets/147054201/b2476666-1347-447a-9850-efa86166710f)
+      version: '3'
+       services:
+       web:
+       build: .
+       ports:
+      - "80:80"
+     database:
+      image: "postgres:13"
+      environment:
+      - POSTGRES_USER=myuser
+      - POSTGRES_PASSWORD=mypassword
+      - POSTGRES_DB=mydatabase
 
 
