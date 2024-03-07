@@ -57,5 +57,6 @@ Een Dockerfile is een script met instructies voor het bouwen van een Docker-imag
 
 Docker Compose is een hulpmiddel voor het definiëren en uitvoeren van meerdere Docker-containers. Een voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services:
 
-![image](https://github.com/Brent123456/project/assets/147054201/be613ce3-7f0a-4e7d-b819-5d6d9ed316c5)
+![image](https://github.com/Brent123456/project/assets/147054201/b2476666-1347-447a-9850-efa86166710f)
+
 
