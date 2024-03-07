@@ -47,13 +47,7 @@ docker images
 
 Een Dockerfile is een script met instructies voor het bouwen van een Docker-image. Hier is een voorbeeld van een eenvoudige Dockerfile die een image bouwt met een eenvoudige webserver:
 
-FROM node:14
-WORKDIR /app
-COPY package*.json ./
-RUN npm install
-COPY . .
-EXPOSE 80
-CMD ["node", "app.js"]
+![image](https://github.com/Brent123456/project/assets/147054201/be87a4ac-9c66-4d1b-94c9-45dd42e5fe9c)
 
 # Docker Compose
 
