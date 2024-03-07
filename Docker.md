@@ -71,3 +71,5 @@ services:
       - POSTGRES_USER=myuser
       - POSTGRES_PASSWORD=mypassword
       - POSTGRES_DB=mydatabase
+![image](https://github.com/Brent123456/project/assets/147054201/be613ce3-7f0a-4e7d-b819-5d6d9ed316c5)
+
