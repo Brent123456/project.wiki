@@ -1,7 +1,7 @@
 # Drupal CMS Tutorial
 
 ## Inleiding tot Drupal
-Drupal is een krachtig open-source content management systeem (CMS) dat wordt gebruikt voor het bouwen van verschillende soorten websites, variërend van persoonlijke blogs tot grote bedrijfsportals. Het is gekozen vanwege zijn flexibiliteit, schaalbaarheid en actieve communityondersteuning.
+Drupal is een krachtig open-source content management systeem (CMS) dat wordt gebruikt voor het bouwen van verschillende soorten websites, variërend van persoonlijke blogs tot grote bedrijfsportals. Gekozen vanwege zijn flexibiliteit, schaalbaarheid.
 
 ## Belangrijkste concepten van Drupal
 ###  **Editors**: 
