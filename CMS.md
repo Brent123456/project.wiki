@@ -30,6 +30,8 @@ Dit commando draait een Docker-container genaamd "my-drupal" op poort 8080 van u
 
 Open uw webbrowser en ga naar 'http://localhost:8080' om de Drupal-installatiepagina te bekijken. Volg de instructies op het scherm om Drupal te installeren en te configureren.
 
+## **Tip**: veel van de CMS Docker images voorzien een docker-compose configuratie waarmee je alles in 1 keer opstart.
+
 ## Hulpbronnen voor problemen
 * Drupal-documentatie
 * [Drupal Stack Exchange](https://drupal.stackexchange.com/)
