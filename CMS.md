@@ -53,7 +53,8 @@ Open uw webbrowser en ga naar 'http://localhost:8080' om de Drupal-installatiepa
 6. **Toevoegen van modules**: Installeer eventueel extra modules die nodig zijn voor extra functionaliteit, zoals een contactformulier of sociale media- 
    integratie.
 
-Screenshots
+## Screenshot
+
 **Hier is een Screenshot van Mijn cv-pagina met Drupal**:
 
 ### Eindresultaat: 
