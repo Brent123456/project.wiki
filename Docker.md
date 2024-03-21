@@ -1,112 +1,88 @@
-# Inleiding Docker
-Docker is een platform dat wordt gebruikt voor het bouwen, verzenden en uitvoeren van applicaties in zogenaamde containers. Deze containers zijn lichtgewicht, draagbare en zelfstandige omgevingen die alle benodigde software, bibliotheken en configuraties bevatten om een applicatie uit te voeren. Docker biedt een gestandaardiseerde manier om applicaties te verpakken, te distribueren en te beheren, waardoor het gemakkelijker wordt om softwareontwikkeling en implementatie te stroomlijnen.
+# Docker Tutorial
+## Inleiding tot Docker
+Docker is een open-source platform dat wordt gebruikt om applicaties te ontwikkelen, te verpakken en uit te voeren in containers. Containers zijn lichtgewicht en draagbaar, waardoor applicaties consistent kunnen worden uitgevoerd in verschillende omgevingen, zoals ontwikkelingsmachines, testomgevingen en productieomgevingen.
 
-# Belangrijkste concepten van Docker
+## Belangrijkste concepten van Docker
+Containers: Een container is een uitvoerbare eenheid waarin een toepassing samen met de bijbehorende runtime, bibliotheken en afhankelijkheden is verpakt.
 
-## Containers:
+Images: Een image is een lichtgewicht, stand-alone, uitvoerbare softwarepakket dat alles bevat wat nodig is om een ​​bepaalde applicatie uit te voeren, inclusief de code, runtime, bibliotheken, omgevingsvariabelen en configuratiebestanden.
 
-Containers zijn geïsoleerde uitvoeringsomgevingen die alle benodigde componenten van een applicatie bevatten, zoals code, runtime, systeembibliotheken en configuraties. Ze zijn draagbaar en consistent, waardoor applicaties probleemloos kunnen worden uitgevoerd op verschillende omgevingen, van ontwikkeling tot productie.
+Dockerfile: Een Dockerfile is een tekstbestand met instructies voor het bouwen van Docker-images. Het definieert de omgeving waarin de container zal worden uitgevoerd.
 
-## Images:
- 
-Een image is een read-only sjabloon met instructies voor het maken van een container. Het bevat alle benodigde bestanden, bibliotheken en configuraties om een specifieke applicatie of service uit te voeren. Images kunnen worden gebouwd vanuit een Dockerfile of kunnen worden gedownload van Docker Hub.
+Docker Hub: Docker Hub is een cloudgebaseerde service voor het delen van Docker-images. Het biedt een gecentraliseerde bron voor het vinden en delen van containerimages.
 
-## Dockerfile:
- 
-Een Dockerfile is een tekstbestand dat een set instructies bevat voor het bouwen van een Docker-image. Het bevat commando's zoals het selecteren van een basissysteemimage, het installeren van softwarepakketten, het kopiëren van bestanden en het instellen van omgevingsvariabelen. Met Dockerfiles kunnen ontwikkelaars een consistente en reproduceerbare omgeving definiëren voor het bouwen van hun applicaties.
+## Installatie-instructies
+### Installatie op Windows
+Ga naar de Docker Hub-website en download Docker Desktop voor Windows.
+Dubbelklik op het gedownloade installatiebestand en volg de instructies op het scherm om Docker Desktop te installeren.
+Na de installatie start u Docker Desktop en volgt u de instructies om het Docker-systeem te initialiseren.
+### Installatie op macOS
+Ga naar de Docker Hub-website en download Docker Desktop voor macOS.
+Dubbelklik op het gedownloade installatiebestand en sleep Docker naar de map Toepassingen.
+Open Docker vanuit de map Toepassingen en volg de instructies om Docker te starten en het Docker-systeem te initialiseren.
+### Installatie op Linux
+Voor Linux distributies, raadpleeg de officiële Docker-documentatie voor Linux.
 
-## Docker Hub: 
+## Bronnen voor hulp
+Docker-documentatie
+Docker-forums
+[Stack Overflow](https://stackoverflow.com/questions/tagged/docker)
 
-Docker Hub is een cloudgebaseerd registry-serviceplatform dat wordt gebruikt voor het opslaan, delen en beheren van Docker-images. Het bevat een enorme verzameling openbare images die door de gemeenschap zijn gemaakt en gedeeld. Ontwikkelaars kunnen ook hun eigen private repositories maken op Docker Hub om hun eigen images op te slaan en te delen binnen hun organisatie.
+## Basiscommando's
+Hier zijn enkele basis Docker-commando's en hun functies:
 
-# Installatie-instructies
-Om Docker te installeren, volg de officiële installatie-instructies voor uw besturingssysteem:
+* docker run: Hiermee kunt u een container uitvoeren op basis van een image.
+* docker build: Hiermee kunt u een Docker-image bouwen vanuit een Dockerfile.
+* docker ps: Toont een lijst van actieve containers.
+* docker images: Toont een lijst van beschikbare images op uw systeem.
 
-## Windows:
+## Hoe te gebruiken
+* Om een container uit te voeren: docker run <image-naam>
+* Om een image te bouwen: docker build -t <image-naam> .
+* Om actieve containers te bekijken: docker ps
+* Om beschikbare images te bekijken: docker images
 
-Ga naar de officiële Docker-website: [Docker for Windows.](https://docs.docker.com/desktop/install/windows-install/)
-Download het installatiebestand voor Docker Desktop voor Windows.
-Voer het installatieprogramma uit en volg de instructies op het scherm.
-Start Docker Desktop nadat de installatie is voltooid.
+## Dockerfile
+Een Dockerfile is een tekstbestand dat de stappen definieert die nodig zijn om een Docker-image te bouwen. Hier is een voorbeeld Dockerfile:
 
-## Hulpbronnen:
+Dockerfile
 
-Docker-documentatie: Docker Desktop for Windows.
-Docker-communityforums:Docker [Desktop for Windows forum.](https://forums.docker.com/c/docker-desktop-for-windows/48)
+     FROM node:14
 
-## macOS:
+     # Stel de werkdirectory in
+     WORKDIR /app
 
-Ga naar de officiële Docker-website: Docker for Mac.
-Download het installatiebestand voor Docker Desktop voor Mac.
-Sleep Docker naar de map Toepassingen in Finder.
-Dubbelklik op Docker.app om de installatie te voltooien.
+     # Kopieer package.json en package-lock.json naar de werkdirectory
+     COPY package*.json ./
 
-## Hulpbronnen:
+     # Installeer afhankelijkheden
+     RUN npm install
 
-Docker-documentatie: Docker Desktop for Mac.
-Docker-communityforums:Docker Desktop for Mac forum.
+     # Kopieer de rest van de applicatie
+     COPY . .
 
-## Linux:
+     # Blootstellen van poort 3000
+     EXPOSE 3000
 
-Voor Linux-gebruikers kunnen de installatiestappen variëren afhankelijk van de distributie. Hier zijn de algemene stappen:
-Ga naar de officiële Docker-website: Docker for Linux.
-Selecteer de documentatie voor jouw specifieke Linux-distributie (bijv. Ubuntu, CentOS, Debian).
-Volg de instructies voor het installeren van Docker Engine op jouw Linux-distributie.
+     # Start de applicatie
+     CMD ["npm", "start"]
 
-## Hulpbronnen:
+Om dit Dockerfile te gebruiken, plaatst u het in de map van uw project en voert u het docker build commando uit.
 
-Docker-documentatie: Docker Engine.
-Docker-communityforums: Docker Engine forum.
-Voor alle besturingssystemen geldt dat als je problemen ondervindt tijdens het installatieproces, je de officiële Docker-documentatie moet raadplegen en ook de Docker-communityforums kunt bezoeken om hulp te vragen van medegebruikers en experts.
+## Docker Compose
+Docker Compose is een tool voor het definiëren en uitvoeren van multi-container Docker-applicaties. Hier is een voorbeeld van een docker-compose.yml-bestand:
 
-# Basiscommando's
+yaml
 
-## docker run: Voert een Docker-container uit.
+    version: '3'
+     services:
+      web:
+       image: nginx:latest
+        ports:
+         - "8080:80"
+       db:
+         image: mysql:5.7
+         environment:
+          MYSQL_ROOT_PASSWORD: example
 
-      docker run -d -p 80:80 --name my-webserver my-webserver-image
-
-
-## docker build: Bouwt een Docker-image vanuit een Dockerfile.
-
-      docker build -t my-webserver-image.
-
-
-## docker ps: Geeft een lijst van alle actieve Docker-containers.
-
-      docker ps
-
-## docker images: Geeft een lijst van alle Docker-images op uw systeem.
-
-      docker images
-
-
-# Dockerfile
-
-Een Dockerfile is een script met instructies voor het bouwen van een Docker-image. Hier is een voorbeeld van een eenvoudige Dockerfile die een image bouwt met een eenvoudige webserver:
-
-      FROM node:14
-      WORKDIR /app
-      COPY package*.json ./
-      RUN npm install
-      COPY . .
-      EXPOSE 80
-      CMD ["node", "app.js"]
-
-# Docker Compose
-
-Docker Compose is een hulpmiddel voor het definiëren en uitvoeren van meerdere Docker-containers. Een voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services:
-
-      version: '3'
-       services:
-       web:
-       build: .
-       ports:
-      - "80:80"
-     database:
-      image: "postgres:13"
-      environment:
-      - POSTGRES_USER=myuser
-      - POSTGRES_PASSWORD=mypassword
-      - POSTGRES_DB=mydatabase
-
-
+Dit docker-compose.yml-bestand definieert twee services: een webserver met Nginx en een MySQL-database. Het bestand kan worden uitgevoerd met het docker-compose up commando.
