@@ -5,11 +5,14 @@ Docker is een open-source platform dat wordt gebruikt om applicaties te ontwikke
 ## Belangrijkste concepten van Docker
 Containers: Een container is een uitvoerbare eenheid waarin een toepassing samen met de bijbehorende runtime, bibliotheken en afhankelijkheden is verpakt.
 
-Images: Een image is een lichtgewicht, stand-alone, uitvoerbare softwarepakket dat alles bevat wat nodig is om een ​​bepaalde applicatie uit te voeren, inclusief de code, runtime, bibliotheken, omgevingsvariabelen en configuratiebestanden.
+### Images: 
+Een image is een lichtgewicht, stand-alone, uitvoerbare softwarepakket dat alles bevat wat nodig is om een ​​bepaalde applicatie uit te voeren, inclusief de code, runtime, bibliotheken, omgevingsvariabelen en configuratiebestanden.
 
-Dockerfile: Een Dockerfile is een tekstbestand met instructies voor het bouwen van Docker-images. Het definieert de omgeving waarin de container zal worden uitgevoerd.
+### Dockerfile: 
+Een Dockerfile is een tekstbestand met instructies voor het bouwen van Docker-images. Het definieert de omgeving waarin de container zal worden uitgevoerd.
 
-Docker Hub: Docker Hub is een cloudgebaseerde service voor het delen van Docker-images. Het biedt een gecentraliseerde bron voor het vinden en delen van containerimages.
+### Docker Hub: 
+Docker Hub is een cloudgebaseerde service voor het delen van Docker-images. Het biedt een gecentraliseerde bron voor het vinden en delen van containerimages.
 
 ## Installatie-instructies
 ### Installatie op Windows
