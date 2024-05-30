@@ -1,3 +1,8 @@
+# Inleiding tot MongoDB
+
+MongoDB is een populaire open-source NoSQL-database die gebruik maakt van een document-georiënteerd datamodel. In plaats van tabellen en rijen, zoals in relationele databases, maakt MongoDB gebruik van JSON-achtige documenten met dynamische schema's. Dit maakt het bijzonder geschikt voor toepassingen die snel moeten schalen en grote hoeveelheden ongestructureerde data verwerken.
+
+
 # Stap 1: Installatie van Docker en Docker Compose
 
 ## 1.1 Docker installeren
@@ -44,6 +49,17 @@
          mongo-data: 
 
 
+
+
+## Deze configuratie doet het volgende:
+
+  *  version: '3.8': Specificeert de versie van het Docker Compose-bestandsformaat.
+  *  services: Definieert de services die deel uitmaken van je applicatie. In dit geval is er één service genaamd mongo.
+  *  image: mongo:latest: Gebruikt de laatste versie van de officiële MongoDB Docker-afbeelding.
+  *  container_name: mongo: Geeft de container een specifieke naam, mongo.
+  *  ports: - "27017:27017": Maakt de MongoDB-server beschikbaar op poort 27017.
+  *  volumes: - mongo-data:/data/db: Maakt een named volume aan genaamd mongo-data en mount dit op /data/db in de container om data persistent op te slaan.
+
 # Stap 3: MongoDB starten met Docker Compose
 
    Voer het volgende commando uit in de directory waar je **'docker-compose.yml'** is opgeslagen:
@@ -52,9 +68,10 @@
 
 
 
-   Dit commando downloadt de MongoDB Docker-afbeelding (indien nog niet gedownload), 
-   maakt een container en start deze in de achtergrond.
+   Dit commando doet het volgende:
 
+   * Downloadt de MongoDB Docker-afbeelding (indien nog niet gedownload).
+   * Maakt een container genaamd mongo en start deze in de achtergrond.
 
 # Stap 4: Bevestigen dat MongoDB werkt
 
@@ -74,44 +91,51 @@ Je kunt toegang krijgen tot de MongoDB-shell binnen de container met het volgend
         docker exec -it mongo mongo 
 
 
-# Stap 6: Documentatie toevoegen aan de Wiki
-Documenteer de bovenstaande stappen in je project-Wiki. Hier is een voorbeeld van hoe je de 
-documentatie kunt structureren:
-________________________________________
-MongoDB opzetten en beheren met Docker Compose
-Installatie
-Docker Installeren
-Ubuntu:
-sh
-Code kopiëren
-sudo apt update sudo apt install docker.io sudo systemctl start docker sudo systemctl enable docker 
-macOS:
-•	Download en installeer Docker Desktop van de officiële website.
-Windows:
-•	Download en installeer Docker Desktop van de officiële website.
-Docker Compose Installeren
-Linux:
-sh
-Code kopiëren
-sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose sudo chmod +x /usr/local/bin/docker-compose 
-Docker Compose Configuratie
-Maak een bestand genaamd docker-compose.yml met de volgende inhoud:
-yaml
-Code kopiëren
-version: '3.8' services: mongo: image: mongo:latest container_name: mongo ports: - "27017:27017" volumes: - mongo-data:/data/db volumes: mongo-data: 
-MongoDB Container starten
-Gebruik het volgende commando om de MongoDB-container te starten:
-sh
-Code kopiëren
-docker-compose up -d 
-Controleren of MongoDB draait
-Controleer de draaiende containers met:
-sh
-Code kopiëren
-docker ps 
-Toegang krijgen tot de MongoDB Shell
-Verbind met de MongoDB-shell in de container:
-sh
-Code kopiëren
-docker exec -it mongo mongo 
+
+# Stap 6: Basisoperaties in MongoDB
+
+  Hier zijn enkele basisoperaties die je kunt uitvoeren in MongoDB nadat je toegang hebt gekregen tot de shell:
+
+## 6.1 Weergeven van databases
+
+Om een lijst van alle databases te zien, gebruik je het commando:
+
+       show dbs
+
+## 6.2 Aanmaken van een database
+
+   Je kunt een nieuwe database aanmaken door de database te selecteren. MongoDB maakt de database aan wanneer je er data in opslaat:
+
+       use mydatabase
+
+## 6.3 Aanmaken van een collectie
+
+Om een nieuwe collectie in de database te maken:
+
+     db.createCollection("mycollection")
+
+## 6.4 Invoegen van documenten
+
+  Om een document in een collectie in te voegen:
+
+       db.mycollection.insertOne({ name: "John", age: 30, city: "New York" })
+
+## 6.5 Vinden van documenten
+
+  Om alle documenten in een collectie te vinden:
+
+       db.mycollection.find()
+
+## 6.6 Updaten van documenten
+
+   Om een document in een collectie bij te werken:
+
+         db.mycollection.updateOne({ name: "John" }, { $set: { age: 31 } })
+
+
+## 6.7 Verwijderen van documenten
+
+   Om een document uit een collectie te verwijderen:
+
+        db.mycollection.deleteOne({ name: "John" })
 
