@@ -2,37 +2,73 @@
 
 ## 1.1 Docker installeren
 
-Voordat je begint, moet Docker op je systeem geïnstalleerd zijn. Volg de installatie-instructies voor jouw besturingssysteem:
-      •	Ubuntu:
-sh
-Code kopiëren
-sudo apt update sudo apt install docker.io sudo systemctl start docker sudo systemctl enable docker 
-•	macOS: Download en installeer Docker Desktop van de officiële website.
-•	Windows: Download en installeer Docker Desktop van de officiële website.
-1.2 Docker Compose installeren
-Docker Compose kan samen met Docker Desktop worden geïnstalleerd op macOS en Windows. Voor Linux kun je de volgende stappen volgen:
-•	Linux:
-sh
-Code kopiëren
-sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose sudo chmod +x /usr/local/bin/docker-compose 
-Stap 2: Creëren van een Docker Compose-bestand
-Maak een bestand met de naam docker-compose.yml in je projectdirectory en voeg de volgende configuratie toe:
-yaml
-Code kopiëren
-version: '3.8' services: mongo: image: mongo:latest container_name: mongo ports: - "27017:27017" volumes: - mongo-data:/data/db volumes: mongo-data: 
-Stap 3: MongoDB starten met Docker Compose
-Voer het volgende commando uit in de directory waar je docker-compose.yml is opgeslagen:
-sh
-Code kopiëren
-docker-compose up -d 
-Dit commando downloadt de MongoDB Docker-afbeelding (indien nog niet gedownload), maakt een container en start deze in de achtergrond.
-Stap 4: Bevestigen dat MongoDB werkt
-Je kunt controleren of de MongoDB-container draait door het volgende commando uit te voeren:
-sh
-Code kopiëren
-docker ps 
-Dit zou een lijst moeten tonen van draaiende containers, inclusief de mongo container.
-Stap 5: Toegang krijgen tot MongoDB
+   Voordat je begint, moet Docker op je systeem geïnstalleerd zijn. Volg de installatie-instructies voor jouw besturingssysteem:
+
+   • **Ubuntu:**
+
+         sudo apt update 
+         sudo apt install docker.io
+         sudo systemctl start docker
+         udo systemctl enable docker 
+
+
+   •**macOS:** Download en installeer Docker Desktop van de officiële website.
+
+   •**Windows:** Download en installeer Docker Desktop van de officiële website.
+
+## 1.2 Docker Compose installeren
+
+   Docker Compose kan samen met Docker Desktop worden geïnstalleerd op macOS en Windows. Voor Linux kun je de volgende stappen volgen:
+
+   •**Linux:**
+
+
+        sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose 
+        sudo chmod +x /usr/local/bin/docker-compose 
+# Stap 2: Creëren van een Docker Compose-bestand
+
+  Maak een bestand met de naam '**docker-compose.yml**' in je projectdirectory en voeg de volgende configuratie toe:
+
+
+      version: '3.8' 
+       services: 
+        mongo:
+           image: mongo:latest 
+           container_name: mongo 
+           ports: 
+             - "27017:27017" 
+           volumes: 
+             - mongo-data:/data/db 
+
+        volumes: 
+         mongo-data: 
+
+
+# Stap 3: MongoDB starten met Docker Compose
+
+   Voer het volgende commando uit in de directory waar je **'docker-compose.yml'** is opgeslagen:
+
+         docker-compose up -d 
+
+
+
+   Dit commando downloadt de MongoDB Docker-afbeelding (indien nog niet gedownload), 
+   maakt een container en start deze in de achtergrond.
+
+
+# Stap 4: Bevestigen dat MongoDB werkt
+
+
+   Je kunt controleren of de MongoDB-container draait door het volgende commando uit te voeren:
+
+      docker ps 
+
+
+   Dit zou een lijst moeten tonen van draaiende containers, inclusief de '**mongo**' container.
+
+
+# Stap 5: Toegang krijgen tot MongoDB
+
 Je kunt toegang krijgen tot de MongoDB-shell binnen de container met het volgende commando:
 sh
 Code kopiëren
