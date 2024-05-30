@@ -1,4 +1,8 @@
-# Inleiding tot MongoDB
+# MongoDB Tutorial
+
+
+
+##  Inleiding tot MongoDB
 
 MongoDB is een populaire open-source NoSQL-database die gebruik maakt van een document-georiënteerd datamodel. In plaats van tabellen en rijen, zoals in relationele databases, maakt MongoDB gebruik van JSON-achtige documenten met dynamische schema's. Dit maakt het bijzonder geschikt voor toepassingen die snel moeten schalen en grote hoeveelheden ongestructureerde data verwerken.
 
