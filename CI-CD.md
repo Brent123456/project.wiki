@@ -96,5 +96,5 @@ Natuurlijk, laten we beginnen met het opzetten van een CI/CD-pijplijn om automat
 
 Je kunt nu een CI/CD-pijplijn instellen om deze stappen automatisch uit te voeren bij elke wijziging in je repository. Afhankelijk van het CI/CD-platform dat je gebruikt (bijvoorbeeld GitHub Actions, Jenkins, CircleCI), kun je een buildscript maken dat de bovenstaande stappen uitvoert en dit integreren in je pijplijn.
 
-Door deze stappen te volgen, kun je een CI/CD-pijplijn opzetten om automatisch een Docker-image te bouwen en naar de GitHub-pakketregistratie te pushen telkens wanneer er wijzigingen in je repository worden gedetecteerd. Succes!
+Door deze stappen te volgen, kun je een CI/CD-pijplijn opzetten om automatisch een Docker-image te bouwen en naar de GitHub-pakketregistratie te pushen telkens wanneer er wijzigingen in je repository worden gedetecteerd.
 
