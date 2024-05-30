@@ -70,11 +70,13 @@
 # Stap 5: Toegang krijgen tot MongoDB
 
 Je kunt toegang krijgen tot de MongoDB-shell binnen de container met het volgende commando:
-sh
-Code kopiëren
-docker exec -it mongo mongo 
-Stap 6: Documentatie toevoegen aan de Wiki
-Documenteer de bovenstaande stappen in je project-Wiki. Hier is een voorbeeld van hoe je de documentatie kunt structureren:
+
+        docker exec -it mongo mongo 
+
+
+# Stap 6: Documentatie toevoegen aan de Wiki
+Documenteer de bovenstaande stappen in je project-Wiki. Hier is een voorbeeld van hoe je de 
+documentatie kunt structureren:
 ________________________________________
 MongoDB opzetten en beheren met Docker Compose
 Installatie
