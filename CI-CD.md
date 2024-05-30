@@ -33,3 +33,66 @@ Er zijn verschillende tools beschikbaar die CI/CD ondersteunen, waaronder:
 
 #### Conclusie
 CI/CD is een cruciaal onderdeel van moderne softwareontwikkeling. Het helpt teams om sneller en betrouwbaarder software te leveren door middel van automatisering en continue verbetering van het ontwikkelingsproces. Het gebruik van CI/CD-praktijken leidt tot efficiëntere workflows, hogere codekwaliteit en snellere tijd naar markt, wat allemaal essentiële voordelen zijn in de huidige, snel veranderende technologische landschap.
+
+
+
+
+Natuurlijk, laten we beginnen met het opzetten van een CI/CD-pijplijn om automatisch een Docker-image naar de GitHub-pakketregistratie te pushen. Hier is een stapsgewijze handleiding in het Nederlands:
+
+### Stap 1: Creëer een basis Docker-image
+
+1. **Maak een Dockerfile aan**: Creëer een bestand met de naam `Dockerfile` in de hoofdmap van je GitHub-repository. Dit bestand bevat instructies voor het bouwen van je Docker-image.
+
+    ```Dockerfile
+    FROM ubuntu:latest
+    RUN apt-get update && apt-get install -y \
+        python3 \
+        python3-pip
+    ```
+
+    Dit is slechts een voorbeeld van een eenvoudige Dockerfile. Je kunt dit aanpassen aan de vereisten van jouw applicatie.
+
+2. **Bouw je Docker-image**: Voer het volgende commando uit in de terminal om je Docker-image te bouwen:
+
+    ```
+    docker build -t <image-naam> .
+    ```
+
+    Vervang `<image-naam>` door de gewenste naam voor je Docker-image.
+
+3. **Test je Docker-image**: Start een container op basis van je nieuwe Docker-image en test of alles werkt zoals verwacht:
+
+    ```
+    docker run -it <image-naam>
+    ```
+
+### Stap 2: Push je Docker-image naar GitHub Package Registry
+
+1. **Authenticatie instellen**: Zorg ervoor dat je Docker-cli geauthenticeerd is om verbinding te maken met GitHub Package Registry. Je kunt dit doen door in te loggen via de Docker-cli:
+
+    ```
+    docker login docker.pkg.github.com
+    ```
+
+2. **Tag je Docker-image**: Voordat je het image kunt pushen naar de GitHub-pakketregistratie, moet je het taggen met het juiste GitHub-pakketregistriepad. Dit doe je als volgt:
+
+    ```
+    docker tag <image-naam> docker.pkg.github.com/<gebruikersnaam>/<repository>/<image-naam>:<versie>
+    ```
+
+    Vervang `<gebruikersnaam>` door je GitHub-gebruikersnaam, `<repository>` door de naam van je repository, `<image-naam>` door de naam van je Docker-image en `<versie>` door de versie van je Docker-image.
+
+3. **Push je Docker-image**: Nadat je je Docker-image hebt getagd, kun je het naar de GitHub-pakketregistratie pushen:
+
+    ```
+    docker push docker.pkg.github.com/<gebruikersnaam>/<repository>/<image-naam>:<versie>
+    ```
+
+    Dit zal je Docker-image naar de GitHub-pakketregistratie pushen.
+
+### Stap 3: Automatiseer met een CI/CD-pijplijn
+
+Je kunt nu een CI/CD-pijplijn instellen om deze stappen automatisch uit te voeren bij elke wijziging in je repository. Afhankelijk van het CI/CD-platform dat je gebruikt (bijvoorbeeld GitHub Actions, Jenkins, CircleCI), kun je een buildscript maken dat de bovenstaande stappen uitvoert en dit integreren in je pijplijn.
+
+Door deze stappen te volgen, kun je een CI/CD-pijplijn opzetten om automatisch een Docker-image te bouwen en naar de GitHub-pakketregistratie te pushen telkens wanneer er wijzigingen in je repository worden gedetecteerd. Succes!
+
