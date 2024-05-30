@@ -40,21 +40,38 @@ veel van de CMS Docker images voorzien een docker-compose configuratie waarmee j
 
 ## cv pagina met Drupal
 
-### Stappen om mijn cv pagina te maken
+**Stappen om een nieuwe pagina aan te maken in Drupal**
 
-1. **Installatie van Drupal via Docker**: Zoals eerder beschreven, installeer Drupal met behulp van Docker.
+# Stap 1: Inhoud toevoegen
 
-2. **Configuratie van Drupal**: Volg de installatiewizard om Drupal te configureren. Maak een databaseverbinding en stel de basisconfiguraties in.
+ Klik links boven op "Inhoud":
 
-3. **Selecteer een thema**: Kies een geschikt thema voor jouw cv-website. Je kunt kiezen uit de beschikbare thema's of een aangepast thema maken.
+![image](https://github.com/Brent123456/project/assets/147054201/d083cfb2-6b1a-4770-84c8-fb5164e1806e)
 
-4. **Inhoud toevoegen**: Maak inhoudstypen aan voor je cv-onderdelen, zoals ervaring, opleiding, vaardigheden, enzovoort. Voeg vervolgens de bijbehorende 
-   inhoud toe.
+Dit brengt je naar de inhoudsbeheerpagina.
 
-5. **Opmaak en styling**: Gebruik de ingebouwde WYSIWYG-editor om de inhoud op te maken en pas de styling aan volgens jouw voorkeuren.
+Klik op "Inhoud toevoegen":
 
-6. **Toevoegen van modules**: Installeer eventueel extra modules die nodig zijn voor extra functionaliteit, zoals een contactformulier of sociale media- 
-   integratie.
+![image](https://github.com/Brent123456/project/assets/147054201/39d9dc73-7278-402b-aee2-50f0e620c1da)
+
+
+Je ziet een lijst met verschillende inhoudstypen die je kunt aanmaken.
+Selecteer "Eenvoudige pagina":
+
+![image](https://github.com/Brent123456/project/assets/147054201/9d9b07ec-e1b6-4607-b0ac-48fa260aeae8)
+
+Dit opent een formulier waarin je de details van je nieuwe pagina kunt invoeren.
+
+# Stap 2: Vul de details van de pagina in
+
+![image](https://github.com/Brent123456/project/assets/147054201/52dd2536-165f-4a80-84bd-7d8e75212ba1)
+
+Vul hier de inhoud van je pagina in. Dit kan tekst zijn, zoals je professionele samenvatting, werkervaring, opleiding, vaardigheden, enzovoort.
+Gebruik de WYSIWYG-editor om de tekst op te maken (vetgedrukt, cursief, lijsten, koppelingen, enz.).
+
+# Stap 3: Pagina opslaan
+Klik op "Opslaan":
+Dit slaat de nieuwe pagina op en maakt deze beschikbaar op je website.
 
 ## Screenshot
 
