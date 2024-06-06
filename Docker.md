@@ -8,6 +8,10 @@ Containers: Een container is een uitvoerbare eenheid waarin een toepassing samen
 ### Images: 
 Een image is een lichtgewicht, stand-alone, uitvoerbare softwarepakket dat alles bevat wat nodig is om een ​​bepaalde applicatie uit te voeren, inclusief de code, runtime, bibliotheken, omgevingsvariabelen en configuratiebestanden.
 
+Hier is ook nog een screenshot van wanneer je ziet als je een image hebt aangemaakt op docker
+![image](https://github.com/Brent123456/project/assets/147054201/71403fb3-95e0-485c-b28f-3242eb51482d)
+
+
 ### Dockerfile: 
 Een Dockerfile is een tekstbestand met instructies voor het bouwen van Docker-images. Het definieert de omgeving waarin de container zal worden uitgevoerd.
 
