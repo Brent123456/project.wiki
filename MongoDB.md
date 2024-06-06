@@ -64,6 +64,15 @@ MongoDB is een populaire open-source NoSQL-database die gebruik maakt van een do
   *  ports: - "27017:27017": Maakt de MongoDB-server beschikbaar op poort 27017.
   *  volumes: - mongo-data:/data/db: Maakt een named volume aan genaamd mongo-data en mount dit op /data/db in de container om data persistent op te slaan.
 
+hier ook een screen dat het aangemaakt is de container
+
+![image](https://github.com/Brent123456/project/assets/147054201/9bc2e2d1-f7ab-47de-a84d-bf5eb0c96010)
+
+
+en dan ook zie je hier de image ervan
+
+![image](https://github.com/Brent123456/project/assets/147054201/a2006184-b81f-492a-9b5d-b32349c7a946)
+
 # Stap 3: MongoDB starten met Docker Compose
 
    Voer het volgende commando uit in de directory waar je **'docker-compose.yml'** is opgeslagen:
